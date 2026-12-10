@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/img"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ArtistPlaceMap"
+        tools:targetApi="31">
+        <activity
+            android:name=".Last.AddPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.ArtistProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.SettingsUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.ReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.SubscribActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.DonationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Last.ReviewUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PerformanceDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AddPointActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Last.ArtistActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Last.SearchActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Last.UserActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

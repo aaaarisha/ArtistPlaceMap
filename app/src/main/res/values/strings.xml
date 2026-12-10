@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ArtistPlaceMap</string>
+    <string name="artistplacemap">ArtistPlaceMap</string>
+    <string name="not_yet_registered_signup">Еще не зарегистрированы? Регистрация</string>
+    <string name="already_an_user_login">Уже есть аккаунт? Авторизация </string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="username">Имя пользователя</string>
+    <string name="password">Пароль</string>
+    <string name="login">Авторизоваться</string>
+    <string name="sign_in">Зарегистрироваться</string>
+    <string name="confirm_password">Подтвердить пароль</string>
+    <string name="email">Почта</string>
+    <string name="Date">Дата:</string>
+    <string name="Subscribe">Подписаться</string>
+    <string name="feedback">Оставьте отзыв</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="profile">Profile</string>
+    <string name="admin">Панель Администратора</string>
+    <string name="you_artist">Являетесь Артистом?</string>
+    <string name="save">Сохранить</string>
+    <string name="_0">0</string>
+    <string-array name="artist_types">
+        <item>Музыкант</item>
+        <item>Певец</item>
+        <item>Танцор</item>
+        <item>Жонглеры</item>
+        <item>Фокусник</item>
+        <item>Художник</item>
+        <item>Мим</item>
+        <item>Иллюзионист</item>
+        <item>Комик</item>
+        <item>человек-статуя</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@drawable/white_background"
+    android:layout_margin="10dp">
+
+    <!-- Заголовок поста -->
+    <TextView
+        android:id="@+id/textArtistName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Имя Артиста"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/blue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Изображение артиста -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/imageArtist"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/gray_background"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textArtistName"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Описание поста -->
+    <TextView
+        android:id="@+id/textDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Описание артиста или поста..."
+        android:textColor="@color/blue"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageArtist" />
+
+    <!-- Лайки и комментарии -->
+    <LinearLayout
+        android:id="@+id/layoutActions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textDescription"
+        android:layout_marginTop="16dp">
+
+        <!-- Иконка лайков -->
+        <ImageView
+            android:id="@+id/imageLikes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/favorite"
+        android:contentDescription="@string/_0" />
+
+        <TextView
+            android:id="@+id/textLikesCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/blue" />
+
+        <!-- Иконка комментариев -->
+        <ImageView
+            android:id="@+id/imageComments"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:src="@drawable/message"
+        android:contentDescription="@string/_0" />
+
+        <TextView
+            android:id="@+id/textCommentsCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/blue" />
+        <!-- Время создания поста -->
+        <TextView
+            android:id="@+id/textCreationTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="1 min ago"
+            android:textColor="@color/blue"
+            android:textSize="14sp"
+            android:layout_weight="1"
+            android:gravity="end" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
